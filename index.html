@@ -71,6 +71,23 @@
         .wide-step .num { color: var(--gold); font-weight: 900; font-size: 14px; letter-spacing: 2px; margin-bottom: 10px; }
         .wide-step h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
         .wide-step p { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.5); }
+        .wide-compare { margin-top: 72px; }
+        .wide-compare > h3 { font-size: clamp(22px, 3.6vw, 30px); font-weight: 800; line-height: 1.4; margin-bottom: 14px; }
+        .wide-compare > p { font-size: 15px; line-height: 1.9; color: rgba(255,255,255,0.55); max-width: 640px; margin: 0 auto; }
+        .compare-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 32px; text-align: left; }
+        .compare-card { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.06); border-radius: 20px; padding: 24px; }
+        .compare-card.good { border-color: rgba(255,215,0,0.45); }
+        .compare-card .tag { font-size: 12px; font-weight: 700; letter-spacing: 1px; color: var(--text-dim); margin-bottom: 12px; }
+        .compare-card.good .tag { color: var(--gold); }
+        .compare-card h4 { font-size: 17px; font-weight: 700; margin: 16px 0 8px; }
+        .compare-card p { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.5); }
+        .scene { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; background: linear-gradient(#1d5a32, #164a29); overflow: hidden; }
+        .scene i { position: absolute; border-radius: 50%; background: #fff; transform: translate(-50%, -50%); }
+        .scene.far i { width: 6px; height: 6px; }
+        .scene.near i { width: 16px; height: 16px; }
+        .scene i.ball { background: var(--gold); }
+        .scene.far i.ball { width: 4px; height: 4px; }
+        .scene.near i.ball { width: 9px; height: 9px; }
         .wide-note { margin-top: 28px; font-size: 13px; line-height: 1.8; color: var(--text-dim); }
         @media (max-width: 768px) { .wide-section { padding: 80px 24px; } }
         @media (max-width: 520px) { .nav-links a[href="#how"], .nav-links a[href="#features"] { display: none; } }
@@ -142,7 +159,7 @@
 <section class="wide-section" id="wide">
     <div class="hl-badge">&#9733; New: Wide Later Video</div>
     <h2>Shoot as usual.<br>It’s recording outside the frame, too.</h2>
-    <p class="desc">With Wide Later Video, STARCLIP records with the wide and ultra wide lenses at the same time. You shoot exactly as you always do. After the game, tap “Widen the shot” in the app to expand the picture into what the ultra wide captured — and get the shot into your video.</p>
+    <p class="desc">With Wide Later Video, STARCLIP records with the wide and ultra wide lenses at the same time. You shoot exactly as you always do. If you’re a beat late following the play and the shot or goal ends up outside the frame, tap “Widen the shot” in the app after the game to expand the picture into what the ultra wide captured — and get that moment into your video.</p>
     <figure class="wide-demo">
         <video src="/img/wide-later.mp4" poster="/img/wide-later.jpg" autoplay muted loop playsinline aria-label="A shot that flew outside the normal frame, shown all the way to the goal after widening"></video>
         <figcaption>The <b>gold frame</b> is your normal shot. Even a shot that flew outside it can be shown all the way to the goal.</figcaption>
@@ -151,6 +168,24 @@
         <div class="wide-step"><div class="num">1</div><h3>Shoot as usual</h3><p>Pick Wide Later Video on the camera screen and record like always. The star for goals works as usual, too.</p></div>
         <div class="wide-step"><div class="num">2</div><h3>Jump to the star</h3><p>After the game, watch full screen from the list and jump straight to each moment you starred.</p></div>
         <div class="wide-step"><div class="num">3</div><h3>Widen the shot</h3><p>Tap “Widen the shot” and export. The video with the shot in it is saved to your camera roll.</p></div>
+    </div>
+    <div class="wide-compare">
+        <h3>Why not just shoot ultra wide?</h3>
+        <p>Film a whole game in ultra wide and the players and the ball look small and far away. STARCLIP records at your usual framing, so the video stays easy to watch. Only the moments you widen get wider.</p>
+        <div class="compare-grid">
+            <div class="compare-card">
+                <div class="tag">Ultra wide the whole game</div>
+                <div class="scene far" aria-hidden="true"><i style="left:45%;top:52%"></i><i style="left:52%;top:46%"></i><i style="left:56%;top:58%"></i><i style="left:49%;top:62%"></i><i style="left:60%;top:50%"></i><i class="ball" style="left:54%;top:53%"></i></div>
+                <h4>Players stay tiny</h4>
+                <p>Even when nothing is happening, the picture stays zoomed out. When you watch it back, it’s hard to follow who is where.</p>
+            </div>
+            <div class="compare-card good">
+                <div class="tag">&#9733; STARCLIP Wide Later Video</div>
+                <div class="scene near" aria-hidden="true"><i style="left:30%;top:55%"></i><i style="left:48%;top:38%"></i><i style="left:62%;top:66%"></i><i style="left:42%;top:74%"></i><i style="left:74%;top:46%"></i><i class="ball" style="left:56%;top:52%"></i></div>
+                <h4>Your usual, easy-to-watch view</h4>
+                <p>You shoot at your usual framing, so players look big and clear. Only the moments you choose get widened — before and after, the video looks just as you shot it.</p>
+            </div>
+        </div>
     </div>
     <p class="wide-note">* Works on iPhones that can record with two lenses at once. Areas the ultra wide didn’t capture can’t be added. Works for photos too (Wide Later Photo).</p>
 </section>
