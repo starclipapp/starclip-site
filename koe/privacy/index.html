@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー — Koe</title>
+    <meta name="description" content="Koe(Mac用の音声キーボード)のプライバシーポリシー。音声認識はすべて端末内で行い、ユーザーデータを一切収集しません。">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --accent: #b98cff;
+            --bg-deep: #050208;
+            --text: #e8e8f0;
+            --text-dim: rgba(255,255,255,0.55);
+        }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; background: var(--bg-deep); color: var(--text); line-height: 1.9; }
+        .wrap { max-width: 720px; margin: 0 auto; padding: 60px 24px 80px; }
+        .brand { font-size: 14px; letter-spacing: 2px; color: var(--text-dim); margin-bottom: 8px; }
+        .brand a { color: var(--text-dim); text-decoration: none; }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+        .updated { font-size: 13px; color: var(--text-dim); margin-bottom: 40px; }
+        h2 { font-size: 19px; font-weight: 600; color: var(--accent); margin: 40px 0 12px; }
+        p, li { font-size: 15px; color: var(--text); }
+        ul { padding-left: 1.4em; }
+        li { margin-bottom: 6px; }
+        .highlight { background: rgba(185,140,255,0.08); border: 1px solid rgba(185,140,255,0.28); border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
+        .highlight p { font-size: 16px; font-weight: 600; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+        th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.1); vertical-align: top; }
+        th { color: var(--text-dim); font-weight: 600; white-space: nowrap; }
+        a { color: var(--accent); }
+        hr { border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 56px 0 40px; }
+        footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 13px; color: var(--text-dim); }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="brand"><a href="/koe/">Koe</a></div>
+    <h1>プライバシーポリシー</h1>
+    <p class="updated">最終更新日: 2026年12月4日</p>
+
+    <div class="highlight">
+        <p>Koeは、ユーザーの個人情報・利用データを一切収集しません。音声認識はすべてお使いのMacの中で行い、話した声や文字を外部のサーバーに送ることはありません。</p>
+    </div>
+
+    <h2>1. 収集する情報</h2>
+    <p>本アプリ(Macアプリ「Koe」)は、個人情報、利用状況、識別子、位置情報を含む、いかなるユーザーデータも収集・送信しません。アカウント登録は不要です。解析SDK・広告SDKは組み込んでいません。</p>
+
+    <h2>2. 音声と文字の取り扱い</h2>
+    <ul>
+        <li>マイクの音声はMacの中で文字にし、外部に送りません。</li>
+        <li>認識の履歴、学習した辞書、診断ログはMacの中にだけ保存します。アプリの設定からいつでも削除できます。</li>
+        <li>「音声を履歴に残す」をオンにしたときだけ、録音をMacの中に保存します。</li>
+        <li>入力した文字は一時的にクリップボードを経由しますが、他の端末と共有されない設定(このMacのみ)で扱い、入力後に元の内容へ戻します。</li>
+    </ul>
+
+    <h2>3. 通信について</h2>
+    <p>初回起動時などに、音声認識モデルをHugging Face(huggingface.co)からダウンロードします。このとき送られるのはファイルを取得するための通常のリクエストだけで、音声や文字は含まれません。モデルのダウンロード後は、インターネットに接続していなくても動作します。</p>
+
+    <h2>4. 各権限の利用目的</h2>
+    <table>
+        <tr><th>マイク</th><td>話した声を文字にするために使用します。</td></tr>
+        <tr><th>アクセシビリティ</th><td>fnキーの検出、カーソル位置への文字の入力、入力後の修正を辞書に学習させるための読み取りに使用します。</td></tr>
+        <tr><th>画面収録</th><td>「Macの音声」を文字にする機能でだけ使用します。画面の内容は保存も送信もしません。</td></tr>
+    </table>
+
+    <h2>5. ポリシーの変更</h2>
+    <p>本ポリシーを変更する場合は、本ページにて告知します。</p>
+
+    <h2>6. お問い合わせ</h2>
+    <p>本ポリシーに関するお問い合わせは、<a class="contact-link" href="#">読み込み中...</a> までご連絡ください。</p>
+
+    <hr>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 4, 2026</p>
+    <div class="highlight">
+        <p>Koe collects no personal or usage data. All speech recognition runs on your Mac; your voice and text are never sent to any server.</p>
+    </div>
+    <h2>Data we collect</h2>
+    <p>None. Koe requires no account and contains no advertising, analytics or tracking.</p>
+    <h2>Audio and text</h2>
+    <p>Microphone audio is transcribed on the Mac and never leaves it. History, the learned dictionary and the diagnostic log are stored only on the Mac and can be deleted in the app. Recordings are kept only if you turn on "keep audio in history". Text passes through the clipboard only on this Mac (not shared with other devices) and the previous clipboard contents are restored.</p>
+    <h2>Network</h2>
+    <p>The app downloads its speech recognition model from Hugging Face (huggingface.co). These requests fetch files only; no audio or text is included. After the download Koe works offline.</p>
+    <h2>Permissions</h2>
+    <p>Microphone: to transcribe your speech. Accessibility: to detect the fn key, type the text at the cursor, and read the text field afterwards so corrections can be learned into the local dictionary. Screen Recording: only for the optional "Mac audio" input; no screen content is stored or sent.</p>
+    <h2>Contact</h2>
+    <p><a class="contact-link" href="#">loading...</a></p>
+
+    <script>
+    (function(){var u='starclipapp',d='gmail.com',e=u+'@'+d;document.querySelectorAll('.contact-link').forEach(function(a){a.href='mai'+'lto:'+e;a.textContent=e;});})();
+    </script>
+
+    <footer>© 2026 Koe — <a href="https://starclip.app/koe/">アプリについて</a></footer>
+</div>
+</body>
+</html>
