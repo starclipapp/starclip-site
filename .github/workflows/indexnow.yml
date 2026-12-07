@@ -1,0 +1,29 @@
+# main に push したら、変わったページを IndexNow（Bing など）に知らせる。
+# GitHub Pages は main の直下をそのまま配信しているので、push が公開になる。このジョブは何もコミットしない。
+name: indexnow
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Pages の公開が終わるのを少し待ってから知らせる（知らせたあとに Bing が読みに来る）
+      - name: wait for pages
+        run: sleep 90
+      - name: indexnow
+        run: |
+          BASE="${{ github.event.before }}"
+          if [ -z "$BASE" ]; then BASE="$(git rev-parse HEAD~1)"; fi
+          python3 tools/indexnow.py "$BASE" HEAD

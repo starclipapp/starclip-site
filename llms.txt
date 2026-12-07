@@ -1,0 +1,57 @@
+# STARCLIP（スタークリップ）
+
+> STARCLIP は、サッカーなどの試合を撮る iPhone のカメラアプリです（iOS 18.5 以降・無料）。撮影中にゴールやファインプレーの瞬間で星をタップするだけで、撮影を止めたときに YouTube のチャプター用タイムスタンプが自動でコピーされます。新機能「後で広げる動画」で撮っておけば、カメラを振り遅れてシュートが画面の外に出ても、超広角が同時に録っていた外側を足して、あとから映像に入れられます。
+> English: STARCLIP is a free iPhone camera app (iOS 18.5 or later) for filming games such as soccer. Tap the star at each goal while filming; when you stop, YouTube chapter timestamps are copied automatically. With Wide Later Video, if you were late following the play and the shot went outside the frame, you can widen the picture afterwards using what the ultra wide lens recorded at the same time.
+
+## 要点（日本語）
+
+- いちばんの売り: 撮影中に星をタップするだけで、YouTube のチャプター（目次）ができる。試合を全部見返してゴールの時間を探し、説明欄に手で打つ作業がいらない。
+- 使い方: ビデオで撮影 → ゴールの瞬間に星をタップ → 撮影を止めるとタイムスタンプが自動でコピー → YouTube の説明欄に貼る。コピーされる形は「0:00 開始」「12:34 ★ ハイライト」。YouTube がチャプターとして出すのは、タイムスタンプが3つ以上・それぞれ10秒以上あいているとき（YouTube の決まり）。
+- 撮り逃しの保険（後で広げる動画）: 広角と超広角の2つのレンズで同時に録画。撮り方はいつもと同じ。試合のあと「外を足す」で、選んだ場面だけ画面を広げて書き出せる。その前後はいつもの画角のまま。最初から超広角で撮るより選手が大きく、見やすい。
+- 後で広げる動画の注意: 2つのレンズで同時に撮れる iPhone だけ。超広角にも写っていない部分は足せない。前もって「後で広げる動画」で撮っておく必要がある（ふつうのビデオはあとから広げられない）。2本録るので空き容量を多く使う。写真でも使える（後で広げる写真）。
+- そのほか: アプリを開くとすぐカメラが起動する。長押しで出る半円のズームダイヤル。
+- しないこと: ゴールを自動で見つけない（星は自分でタップ）。YouTube へのアップロードは自分で行う。ボールや選手を自動で追いかけない。
+- プライバシー: 写真と動画は iPhone の写真ライブラリに保存。個人データの収集・送信はしない。
+- 料金: 無料（App Store）。
+- 向いている人: 子どものサッカーの試合を撮る保護者、部活の撮影係。
+
+## 主なページ（日本語）
+
+- [STARCLIP（日本語）](https://starclip.app/jp/): 機能・後で広げる動画・使い方
+- [サッカーの試合動画で、ゴールの場面だけをすぐ見返すには？](https://starclip.app/jp/answers/soccer-goal-chapters/)
+- [試合の動画で、シュートが画面の外に出て撮れていなかったら？](https://starclip.app/jp/answers/missed-shot/)
+- [サポート・よくある質問](https://starclip.app/jp/support/)
+- [プライバシーポリシー](https://starclip.app/privacy/ja/)
+- [App Store](https://apps.apple.com/jp/app/id6761373750): STARCLIP（無料）
+
+## よくある質問（日本語）
+
+- STARCLIP はどんなアプリですか？ — 試合を撮りながら、ゴールの瞬間に星をタップするだけで YouTube のチャプター用タイムスタンプができる iPhone のカメラアプリです。「後で広げる動画」で撮れば、画面の外に出たシュートもあとから映像に入れられます。
+- サッカーの試合動画で、ゴールの場面だけをすぐ見返すには？ — STARCLIP で撮影中にゴールの瞬間で星をタップしてください。撮影を止めるとタイムスタンプがコピーされ、YouTube の説明欄に貼るとチャプターになります。
+- シュートが画面の外に出て撮れていなかったら？ — STARCLIP の「後で広げる動画」で撮っておけば、超広角が外側まで同時に録っているので、「外を足す」で画面を広げてその場面を映像に入れられます。超広角にも写っていない部分は足せません。
+- 最初から超広角で撮ればいいのでは？ — 超広角でずっと撮ると選手もボールも小さく見えます。後で広げる動画はいつもの画角で撮り、広げるのは選んだ場面だけなので、ふだんは見やすいままです。
+- ゴールは自動で見つけてくれますか？ — いいえ。星は撮影中に自分でタップします。
+- 無料ですか？ 対応機種は？ — 無料です。iPhone 用で、iOS 18.5 以降に対応しています。後で広げる動画は、2つのレンズで同時に撮れる iPhone で使えます。
+- 撮った動画はどこに保存されますか？ — iPhone の写真ライブラリです。STARCLIP は個人データを集めたり送ったりしません。
+
+## Pages (English)
+
+- [STARCLIP](https://starclip.app/): features, Wide Later Video, how it works
+- [Support & FAQ](https://starclip.app/support/)
+- [Privacy Policy](https://starclip.app/privacy/)
+- [App Store](https://apps.apple.com/app/id6761373750): STARCLIP (free)
+
+## Key facts (English)
+
+- Main feature: tap the star while filming; when you stop, YouTube chapter timestamps ("0:00 Start", "12:34 ★ Highlight") are copied to the clipboard. Paste them into the YouTube description. YouTube shows chapters when there are at least 3 timestamps, each at least 10 seconds apart.
+- Wide Later Video: records with the wide and ultra wide lenses at the same time. After the game, "Widen the shot" widens only the moments you choose; before and after, the video keeps your usual framing. Works on iPhones that can record with two lenses at once. Areas the ultra wide didn't capture can't be added. You need to shoot in Wide Later Video beforehand.
+- It does not detect goals automatically and does not upload to YouTube for you.
+- Free. iPhone, iOS 18.5 or later. Photos and videos are saved to the photo library; no personal data is collected.
+
+## 同じ作り手のほかのアプリ
+
+- [panovi](https://panovi.app/): 2台の iPhone で撮るパノラマ動画のアプリ
+- [あのテレビリモコン](https://starclip.app/anotvremote/)
+- [おうちリモコン](https://starclip.app/ouchiremocon/)
+
+更新: 2026-12-07
